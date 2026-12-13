@@ -111,6 +111,13 @@ the change files) is not part of this sample. For the full dataset, a custom
 geography subset (a prefecture, a city, a set of use categories), or a format
 you need — Parquet, SQLite, an API — write to **nihongrid.jp@gmail.com**.
 
+## Related Nihon Grid projects
+
+- **[Japan Inbound Tourism Monitor](https://nihon-grid-tourism.pages.dev)**:
+  Monthly foreign guest nights by prefecture, hotel occupancy trends, and a
+  2026–2027 Japanese public holiday planning calendar based on official
+  Japan Tourism Agency statistics.
+
 ## Source, licence and attribution
 
 The statistics are published by MLIT through e-Stat under the e-Stat Terms of
