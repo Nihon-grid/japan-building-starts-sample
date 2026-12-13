@@ -1,0 +1,101 @@
+﻿month,prefecture_code,prefecture_en,prefecture_ja,municipality_code,municipality_en,municipality_ja,geo_level,use_category_code,use_category_en,floor_area_sqm
+2026-09,JP-01,Hokkaido,北海道,011002,Sapporo,札幌市,municipality,ALL,All uses,145185
+2026-09,JP-01,Hokkaido,北海道,011002,Sapporo,札幌市,municipality,A,Residential (dwelling-only),94931
+2026-09,JP-01,Hokkaido,北海道,011002,Sapporo,札幌市,municipality,C,Residential/commercial mixed-use,3626
+2026-09,JP-01,Hokkaido,北海道,011002,Sapporo,札幌市,municipality,J,Wholesale and retail trade,596
+2026-09,JP-01,Hokkaido,北海道,011002,Sapporo,札幌市,municipality,M,Accommodation and food services,3475
+2026-09,JP-04,Miyagi,宮城県,041009,Sendai,仙台市,municipality,ALL,All uses,67928
+2026-09,JP-04,Miyagi,宮城県,041009,Sendai,仙台市,municipality,A,Residential (dwelling-only),52296
+2026-09,JP-04,Miyagi,宮城県,041009,Sendai,仙台市,municipality,C,Residential/commercial mixed-use,727
+2026-09,JP-04,Miyagi,宮城県,041009,Sendai,仙台市,municipality,J,Wholesale and retail trade,2660
+2026-09,JP-04,Miyagi,宮城県,041009,Sendai,仙台市,municipality,M,Accommodation and food services,122
+2026-09,JP-13,Tokyo,東京都,131016,Chiyoda,千代田区,municipality,ALL,All uses,8216
+2026-09,JP-13,Tokyo,東京都,131016,Chiyoda,千代田区,municipality,A,Residential (dwelling-only),190
+2026-09,JP-13,Tokyo,東京都,131016,Chiyoda,千代田区,municipality,C,Residential/commercial mixed-use,2692
+2026-09,JP-13,Tokyo,東京都,131016,Chiyoda,千代田区,municipality,J,Wholesale and retail trade,0
+2026-09,JP-13,Tokyo,東京都,131016,Chiyoda,千代田区,municipality,M,Accommodation and food services,0
+2026-09,JP-14,Kanagawa,神奈川県,141003,Yokohama,横浜市,municipality,ALL,All uses,178080
+2026-09,JP-14,Kanagawa,神奈川県,141003,Yokohama,横浜市,municipality,A,Residential (dwelling-only),150749
+2026-09,JP-14,Kanagawa,神奈川県,141003,Yokohama,横浜市,municipality,C,Residential/commercial mixed-use,7086
+2026-09,JP-14,Kanagawa,神奈川県,141003,Yokohama,横浜市,municipality,J,Wholesale and retail trade,296
+2026-09,JP-14,Kanagawa,神奈川県,141003,Yokohama,横浜市,municipality,M,Accommodation and food services,115
+2026-09,JP-23,Aichi,愛知県,231002,Nagoya,名古屋市,municipality,ALL,All uses,155051
+2026-09,JP-23,Aichi,愛知県,231002,Nagoya,名古屋市,municipality,A,Residential (dwelling-only),110920
+2026-09,JP-23,Aichi,愛知県,231002,Nagoya,名古屋市,municipality,C,Residential/commercial mixed-use,3016
+2026-09,JP-23,Aichi,愛知県,231002,Nagoya,名古屋市,municipality,J,Wholesale and retail trade,3375
+2026-09,JP-23,Aichi,愛知県,231002,Nagoya,名古屋市,municipality,M,Accommodation and food services,3299
+2026-09,JP-26,Kyoto,京都府,261009,Kyoto,京都市,municipality,ALL,All uses,84489
+2026-09,JP-26,Kyoto,京都府,261009,Kyoto,京都市,municipality,A,Residential (dwelling-only),59749
+2026-09,JP-26,Kyoto,京都府,261009,Kyoto,京都市,municipality,C,Residential/commercial mixed-use,1826
+2026-09,JP-26,Kyoto,京都府,261009,Kyoto,京都市,municipality,J,Wholesale and retail trade,1425
+2026-09,JP-26,Kyoto,京都府,261009,Kyoto,京都市,municipality,M,Accommodation and food services,2965
+2026-09,JP-27,Osaka,大阪府,271004,Osaka,大阪市,municipality,ALL,All uses,240483
+2026-09,JP-27,Osaka,大阪府,271004,Osaka,大阪市,municipality,A,Residential (dwelling-only),121666
+2026-09,JP-27,Osaka,大阪府,271004,Osaka,大阪市,municipality,C,Residential/commercial mixed-use,6175
+2026-09,JP-27,Osaka,大阪府,271004,Osaka,大阪市,municipality,J,Wholesale and retail trade,4061
+2026-09,JP-27,Osaka,大阪府,271004,Osaka,大阪市,municipality,M,Accommodation and food services,11876
+2026-09,JP-28,Hyogo,兵庫県,281000,Kobe,神戸市,municipality,ALL,All uses,54843
+2026-09,JP-28,Hyogo,兵庫県,281000,Kobe,神戸市,municipality,A,Residential (dwelling-only),44667
+2026-09,JP-28,Hyogo,兵庫県,281000,Kobe,神戸市,municipality,C,Residential/commercial mixed-use,1622
+2026-09,JP-28,Hyogo,兵庫県,281000,Kobe,神戸市,municipality,J,Wholesale and retail trade,71
+2026-09,JP-28,Hyogo,兵庫県,281000,Kobe,神戸市,municipality,M,Accommodation and food services,6103
+2026-09,JP-34,Hiroshima,広島県,341002,Hiroshima,広島市,municipality,ALL,All uses,64423
+2026-09,JP-34,Hiroshima,広島県,341002,Hiroshima,広島市,municipality,A,Residential (dwelling-only),46469
+2026-09,JP-34,Hiroshima,広島県,341002,Hiroshima,広島市,municipality,C,Residential/commercial mixed-use,1298
+2026-09,JP-34,Hiroshima,広島県,341002,Hiroshima,広島市,municipality,J,Wholesale and retail trade,8641
+2026-09,JP-34,Hiroshima,広島県,341002,Hiroshima,広島市,municipality,M,Accommodation and food services,114
+2026-09,JP-40,Fukuoka,福岡県,401307,Fukuoka,福岡市,municipality,ALL,All uses,131244
+2026-09,JP-40,Fukuoka,福岡県,401307,Fukuoka,福岡市,municipality,A,Residential (dwelling-only),87327
+2026-09,JP-40,Fukuoka,福岡県,401307,Fukuoka,福岡市,municipality,C,Residential/commercial mixed-use,3727
+2026-09,JP-40,Fukuoka,福岡県,401307,Fukuoka,福岡市,municipality,J,Wholesale and retail trade,552
+2026-09,JP-40,Fukuoka,福岡県,401307,Fukuoka,福岡市,municipality,M,Accommodation and food services,10213
+2026-10,JP-01,Hokkaido,北海道,011002,Sapporo,札幌市,municipality,ALL,All uses,92105
+2026-10,JP-01,Hokkaido,北海道,011002,Sapporo,札幌市,municipality,A,Residential (dwelling-only),74177
+2026-10,JP-01,Hokkaido,北海道,011002,Sapporo,札幌市,municipality,C,Residential/commercial mixed-use,2640
+2026-10,JP-01,Hokkaido,北海道,011002,Sapporo,札幌市,municipality,J,Wholesale and retail trade,218
+2026-10,JP-01,Hokkaido,北海道,011002,Sapporo,札幌市,municipality,M,Accommodation and food services,4099
+2026-10,JP-04,Miyagi,宮城県,041009,Sendai,仙台市,municipality,ALL,All uses,93851
+2026-10,JP-04,Miyagi,宮城県,041009,Sendai,仙台市,municipality,A,Residential (dwelling-only),49118
+2026-10,JP-04,Miyagi,宮城県,041009,Sendai,仙台市,municipality,C,Residential/commercial mixed-use,2297
+2026-10,JP-04,Miyagi,宮城県,041009,Sendai,仙台市,municipality,J,Wholesale and retail trade,278
+2026-10,JP-04,Miyagi,宮城県,041009,Sendai,仙台市,municipality,M,Accommodation and food services,1762
+2026-10,JP-13,Tokyo,東京都,131016,Chiyoda,千代田区,municipality,ALL,All uses,1138
+2026-10,JP-13,Tokyo,東京都,131016,Chiyoda,千代田区,municipality,A,Residential (dwelling-only),0
+2026-10,JP-13,Tokyo,東京都,131016,Chiyoda,千代田区,municipality,C,Residential/commercial mixed-use,0
+2026-10,JP-13,Tokyo,東京都,131016,Chiyoda,千代田区,municipality,J,Wholesale and retail trade,0
+2026-10,JP-13,Tokyo,東京都,131016,Chiyoda,千代田区,municipality,M,Accommodation and food services,0
+2026-10,JP-14,Kanagawa,神奈川県,141003,Yokohama,横浜市,municipality,ALL,All uses,173180
+2026-10,JP-14,Kanagawa,神奈川県,141003,Yokohama,横浜市,municipality,A,Residential (dwelling-only),153661
+2026-10,JP-14,Kanagawa,神奈川県,141003,Yokohama,横浜市,municipality,C,Residential/commercial mixed-use,2493
+2026-10,JP-14,Kanagawa,神奈川県,141003,Yokohama,横浜市,municipality,J,Wholesale and retail trade,262
+2026-10,JP-14,Kanagawa,神奈川県,141003,Yokohama,横浜市,municipality,M,Accommodation and food services,112
+2026-10,JP-23,Aichi,愛知県,231002,Nagoya,名古屋市,municipality,ALL,All uses,177207
+2026-10,JP-23,Aichi,愛知県,231002,Nagoya,名古屋市,municipality,A,Residential (dwelling-only),147272
+2026-10,JP-23,Aichi,愛知県,231002,Nagoya,名古屋市,municipality,C,Residential/commercial mixed-use,2934
+2026-10,JP-23,Aichi,愛知県,231002,Nagoya,名古屋市,municipality,J,Wholesale and retail trade,3173
+2026-10,JP-23,Aichi,愛知県,231002,Nagoya,名古屋市,municipality,M,Accommodation and food services,631
+2026-10,JP-26,Kyoto,京都府,261009,Kyoto,京都市,municipality,ALL,All uses,72167
+2026-10,JP-26,Kyoto,京都府,261009,Kyoto,京都市,municipality,A,Residential (dwelling-only),47715
+2026-10,JP-26,Kyoto,京都府,261009,Kyoto,京都市,municipality,C,Residential/commercial mixed-use,7545
+2026-10,JP-26,Kyoto,京都府,261009,Kyoto,京都市,municipality,J,Wholesale and retail trade,469
+2026-10,JP-26,Kyoto,京都府,261009,Kyoto,京都市,municipality,M,Accommodation and food services,3952
+2026-10,JP-27,Osaka,大阪府,271004,Osaka,大阪市,municipality,ALL,All uses,223364
+2026-10,JP-27,Osaka,大阪府,271004,Osaka,大阪市,municipality,A,Residential (dwelling-only),145979
+2026-10,JP-27,Osaka,大阪府,271004,Osaka,大阪市,municipality,C,Residential/commercial mixed-use,12793
+2026-10,JP-27,Osaka,大阪府,271004,Osaka,大阪市,municipality,J,Wholesale and retail trade,5228
+2026-10,JP-27,Osaka,大阪府,271004,Osaka,大阪市,municipality,M,Accommodation and food services,19542
+2026-10,JP-28,Hyogo,兵庫県,281000,Kobe,神戸市,municipality,ALL,All uses,89428
+2026-10,JP-28,Hyogo,兵庫県,281000,Kobe,神戸市,municipality,A,Residential (dwelling-only),62390
+2026-10,JP-28,Hyogo,兵庫県,281000,Kobe,神戸市,municipality,C,Residential/commercial mixed-use,1908
+2026-10,JP-28,Hyogo,兵庫県,281000,Kobe,神戸市,municipality,J,Wholesale and retail trade,898
+2026-10,JP-28,Hyogo,兵庫県,281000,Kobe,神戸市,municipality,M,Accommodation and food services,0
+2026-10,JP-34,Hiroshima,広島県,341002,Hiroshima,広島市,municipality,ALL,All uses,72237
+2026-10,JP-34,Hiroshima,広島県,341002,Hiroshima,広島市,municipality,A,Residential (dwelling-only),41219
+2026-10,JP-34,Hiroshima,広島県,341002,Hiroshima,広島市,municipality,C,Residential/commercial mixed-use,381
+2026-10,JP-34,Hiroshima,広島県,341002,Hiroshima,広島市,municipality,J,Wholesale and retail trade,229
+2026-10,JP-34,Hiroshima,広島県,341002,Hiroshima,広島市,municipality,M,Accommodation and food services,3509
+2026-10,JP-40,Fukuoka,福岡県,401307,Fukuoka,福岡市,municipality,ALL,All uses,128554
+2026-10,JP-40,Fukuoka,福岡県,401307,Fukuoka,福岡市,municipality,A,Residential (dwelling-only),94794
+2026-10,JP-40,Fukuoka,福岡県,401307,Fukuoka,福岡市,municipality,C,Residential/commercial mixed-use,2252
+2026-10,JP-40,Fukuoka,福岡県,401307,Fukuoka,福岡市,municipality,J,Wholesale and retail trade,3833
+2026-10,JP-40,Fukuoka,福岡県,401307,Fukuoka,福岡市,municipality,M,Accommodation and food services,9278
